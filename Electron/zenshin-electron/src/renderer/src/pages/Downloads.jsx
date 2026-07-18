@@ -106,7 +106,7 @@ function Downloads() {
                 <img
                   src={anime?.bannerImage}
                   alt=""
-                  className="bg top-7 z-0 h-72 w-full border-2  object-cover opacity-20 blur-sm saturate-150 2xl:h-96"
+                  className="bg top-7 z-0 h-72 w-full border-2 object-cover opacity-20 blur-sm saturate-150 2xl:h-96"
                 />
               </div>
             )}

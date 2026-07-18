@@ -33,6 +33,7 @@
     "@wordpress/autop": "^4.6.0",
     "axios": "^1.7.4",
     "chalk": "^5.0.0",
+    "cjs": "^0.0.11",
     "comlink": "^4.4.2",
     "cors": "^2.8.5",
     "date-fns": "^3.6.0",
@@ -60,7 +61,8 @@
     "tailwindcss-animated": "^1.1.2",
     "webtorrent": "^2.5.19",
     "ws": "^8.18.0",
-    "xml2js": "^0.6.2"
+    "xml2js": "^0.6.2",
+    "zenshin": "link:"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config": "^1.0.2",

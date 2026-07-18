@@ -108,4 +108,3 @@ export const getParsedAnilistQuery = (variables) => {
 
   return queryStr
 }
-

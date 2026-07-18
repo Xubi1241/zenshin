@@ -6,7 +6,7 @@ import Pikacon from '../assets/pikacon.ico'
 function Sidebar() {
   const navigate = useNavigate()
   return (
-    <div className="sidebar fixed flex h-full z-50 w-12 flex-col px-2">
+    <div className="sidebar fixed z-50 flex h-full w-12 flex-col px-2">
       <div className="flex flex-col justify-center gap-y-5">
         <Button className="nodrag" color="gray" variant="soft" size={'1'}>
           <Link to="/newreleases">

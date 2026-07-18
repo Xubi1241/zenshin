@@ -5,6 +5,11 @@
       "taskLabel": "task-zenshin-electron",
       "appliesTo": "/",
       "type": "launch"
+    },
+    {
+      "taskLabel": "task-package",
+      "appliesTo": "package.json",
+      "type": "launch"
     }
   ]
 }

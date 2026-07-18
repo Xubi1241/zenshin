@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-Zenshin",
+      "appliesTo": "Electron/zenshin-electron/dist/win-unpacked/Zenshin.exe",
+      "type": "launch"
+    }
+  ]
+}

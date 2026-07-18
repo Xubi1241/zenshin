@@ -1,5 +1,5 @@
-import { useQuery } from "@tanstack/react-query";
-import { getTopAiringAnime } from "../utils/helper";
+import { useQuery } from '@tanstack/react-query'
+import { getTopAiringAnime } from '../utils/helper'
 
 export default function useTopAiringAnime() {
   const {
@@ -8,10 +8,10 @@ export default function useTopAiringAnime() {
     error,
     status
   } = useQuery({
-    queryKey: ["top_airing_anime"],
+    queryKey: ['top_airing_anime'],
     queryFn: getTopAiringAnime,
-    staleTime: 1000 * 60 * 10, // 10 mins
-  });
+    staleTime: 1000 * 60 * 10 // 10 mins
+  })
 
-  return { isLoading, topAiringAnime, error, status };
+  return { isLoading, topAiringAnime, error, status }
 }

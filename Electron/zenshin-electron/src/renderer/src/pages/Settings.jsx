@@ -41,7 +41,7 @@ export default function Settings() {
     downloadLimit === -1 ? '' : downloadLimit
   )
 
-  console.log('downloadLimit', downloadLimit);
+  console.log('downloadLimit', downloadLimit)
 
   function toggleGlow() {
     const newGlowState = !glow // Determine the new state

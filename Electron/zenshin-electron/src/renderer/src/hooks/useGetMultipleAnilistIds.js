@@ -71,9 +71,8 @@ async function getMultipleAnilistIds(ids) {
       body: JSON.stringify({ query })
     })
     const data = await response.json()
-    console.log('Fetched Data:', data);
+    console.log('Fetched Data:', data)
     return data
-
   } catch (error) {
     console.error('Error:', error)
     throw new Error(error)

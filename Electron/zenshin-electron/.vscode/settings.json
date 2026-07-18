@@ -8,7 +8,5 @@
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "python-envs.workspaceSearchPaths": [
-    ".venv"
-  ]
+  "python-envs.workspaceSearchPaths": [".venv"]
 }

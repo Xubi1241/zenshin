@@ -56,7 +56,7 @@ export default function Pagination({
   const pageCount = Math.ceil(arraySize / pageSize)
   return (
     <div
-      className={`flex ${position ? position : 'absolute'} w-fit mx-2 items-center justify-center`}
+      className={`flex ${position ? position : 'absolute'} mx-2 w-fit items-center justify-center`}
       // } w-fit items-center justify-center rounded-sm border-[1px] border-[#43484e]`}
     >
       <IconButton

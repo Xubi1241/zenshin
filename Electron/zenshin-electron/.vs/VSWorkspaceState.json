@@ -1,12 +1,10 @@
 {
   "ExpandedNodes": [
     "",
-    "\\resources",
-    "\\src",
-    "\\src\\preload",
-    "\\src\\renderer",
-    "\\src\\renderer\\public",
-    "\\src\\renderer\\src"
+    "\\Local settings (.vs)",
+    "\\Local settings (.vs)\\zenshin-electron",
+    "\\Local settings (.vs)\\zenshin-electron\\config"
   ],
-  "PreviewInSolutionExplorer": false
+  "SelectedNode": "\\package.json",
+  "PreviewInSolutionExplorer": true
 }

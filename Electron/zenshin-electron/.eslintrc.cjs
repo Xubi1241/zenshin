@@ -10,7 +10,6 @@ module.exports = {
     // Example rules set to 'warn' instead of 'error'
     'no-console': 'warn',
     'no-unused-vars': 'warn',
-    'react/prop-types': 'warn',
-  },
-
+    'react/prop-types': 'warn'
+  }
 }

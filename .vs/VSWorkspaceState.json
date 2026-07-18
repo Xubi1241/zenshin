@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Electron",
+    "\\Electron\\zenshin-electron",
+    "\\Electron\\zenshin-electron\\dist",
+    "\\Electron\\zenshin-electron\\dist\\win-unpacked"
+  ],
+  "SelectedNode": "\\Electron\\zenshin-electron\\dist\\builder-debug.yml",
+  "PreviewInSolutionExplorer": true
+}

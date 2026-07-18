@@ -45,7 +45,7 @@ export default function AnimeCard({ data }) {
       <div className="z-20 flex w-[85%] flex-col gap-y-1">
         <div
           title={data?.title?.romaji}
-          className=" line-clamp-2 h-11 w-full text-sm font-medium opacity-90"
+          className="line-clamp-2 h-11 w-full text-sm font-medium opacity-90"
         >
           {data?.title?.romaji}
         </div>

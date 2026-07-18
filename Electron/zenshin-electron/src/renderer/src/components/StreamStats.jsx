@@ -38,7 +38,7 @@ export default function StreamStats({ magnetURI }) {
             <strong>Uploaded:</strong> {formatBytes(details?.uploaded)}
           </p>
         </div>
-        <div className="grid grid-flow-row grid-cols-2 lg:grid-cols-3 overflow-hidden text-sm">
+        <div className="grid grid-flow-row grid-cols-2 overflow-hidden text-sm lg:grid-cols-3">
           {/* <div className="relative grid grid-flow-col-dense grid-cols-3 gap-x-12 overflow-hidden border text-sm"> */}
           <p className="flex gap-x-2">
             <p className="text-nowrap">Download Speed: </p>{' '}
