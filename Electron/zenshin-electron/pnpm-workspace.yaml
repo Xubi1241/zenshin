@@ -1,0 +1,11 @@
+allowBuilds:
+  bufferutil: true
+  core-js: true
+  electron: true
+  electron-deeplink: true
+  esbuild: true
+  ip-set: true
+  node-datachannel: true
+  register-scheme: true
+  utf-8-validate: true
+  utp-native: true
