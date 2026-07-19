@@ -64,6 +64,12 @@
     "xml2js": "^0.6.2",
     "zenshin": "link:"
   },
+  "peerDependencyRules": {
+    "allowedVersions": {
+      "eslint": "^10.0.0",
+      "utf-8-validate": "^6.0.0"
+    }
+  },
   "devDependencies": {
     "@electron-toolkit/eslint-config": "^1.0.2",
     "@electron-toolkit/eslint-config-prettier": "^2.0.0",
@@ -71,7 +77,8 @@
     "autoprefixer": "^10.4.20",
     "electron": "^34.0.2",
     "electron-builder": "^25.1.8",
-    "electron-vite": "^2.3.0",
+    "electron-toolkit": "^1.0.24",
+    "electron-vite": "^5.0.0",
     "eslint": "^8.57.0",
     "eslint-plugin-react": "^7.34.3",
     "postcss": "^8.4.41",

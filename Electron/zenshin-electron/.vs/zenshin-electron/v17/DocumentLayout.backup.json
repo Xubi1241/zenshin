@@ -3,15 +3,23 @@
   "WorkspaceRootPath": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron-builder.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:electron-builder.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Xubi\\AppData\\Local\\Microsoft\\VisualStudio\\17.0_d141f361\\OpenFolder\\CMakeWorkspaceSettings_schema.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Xubi\\AppData\\Local\\Microsoft\\VisualStudio\\17.0_d141f361\\OpenFolder\\CMakeWorkspaceSettings_schema.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron.vite.config.mjs||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:electron.vite.config.mjs||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
@@ -24,15 +32,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "electron-builder.yml",
+              "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron-builder.yml",
+              "RelativeDocumentMoniker": "electron-builder.yml",
+              "ToolTip": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron-builder.yml",
+              "RelativeToolTip": "electron-builder.yml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-07-18T03:08:08.019Z",
+              "IsPinned": true
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "package.json",
+              "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\package.json",
+              "RelativeDocumentMoniker": "package.json",
+              "ToolTip": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\package.json",
+              "RelativeToolTip": "package.json",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAkwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-18T04:39:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "electron.vite.config.mjs",
+              "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron.vite.config.mjs",
+              "RelativeDocumentMoniker": "electron.vite.config.mjs",
+              "ToolTip": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron.vite.config.mjs",
+              "RelativeToolTip": "electron.vite.config.mjs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-18T04:25:20.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "tasks.vs.json",
               "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\.vs\\tasks.vs.json",
               "RelativeDocumentMoniker": ".vs\\tasks.vs.json",
@@ -40,8 +86,7 @@
               "RelativeToolTip": ".vs\\tasks.vs.json",
               "ViewState": "AgIAAAIAAAAAAAAAAAAewAgAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-18T03:15:23.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-18T03:15:23.754Z"
             },
             {
               "$type": "Document",
@@ -51,25 +96,11 @@
               "ToolTip": "C:\\Users\\Xubi\\AppData\\Local\\Microsoft\\VisualStudio\\17.0_d141f361\\OpenFolder\\CMakeWorkspaceSettings_schema.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-18T03:09:52.235Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-18T03:09:52.235Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "electron-builder.yml",
-              "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron-builder.yml",
-              "RelativeDocumentMoniker": "electron-builder.yml",
-              "ToolTip": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\Electron\\zenshin-electron\\electron-builder.yml",
-              "RelativeToolTip": "electron-builder.yml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-07-18T03:08:08.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": ".gitignore",
               "DocumentMoniker": "H:\\ezarr\\mpv-hero-v1.0\\zh\\zenshin\\.gitignore",
               "RelativeDocumentMoniker": "..\\..\\.gitignore",
@@ -77,8 +108,11 @@
               "RelativeToolTip": "..\\..\\.gitignore",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-07-18T00:55:58.655Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-18T00:55:58.655Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }
